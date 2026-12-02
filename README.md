@@ -46,7 +46,7 @@ Tooltip (najechanie myszą) pokazuje bieżące wartości.
 ## ups_tray_widget.py
 
 Widget na pulpicie Xfce
-![Alt text](images/ups_qoltec_linux.png)
+![Alt text](images/ups_qoltec_widget_linux.png)
 
 ups_tray_widget.py - ikona UPS Qoltec w zasobniku systemowym (XFCE: Obszar powiadomień).
 
