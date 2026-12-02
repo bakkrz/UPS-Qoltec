@@ -24,7 +24,7 @@ Uprawnienia: użytkownik musi należeć do grupy 'dialout' (Debian/Ubuntu):
 ## ups_tray.py
 
 Info o UPS
-![Alt UPS Qoltec application](images/info_ups_qoltec_53770.png)
+![Alt text](images/info_ups_qoltec_53770.png)
 
 ups_tray.py - ikona UPS Qoltec w zasobniku systemowym (XFCE: Obszar powiadomień).
 
@@ -46,7 +46,7 @@ Tooltip (najechanie myszą) pokazuje bieżące wartości.
 ## ups_tray_widget.py
 
 Widget na pulpicie Xfce
-![Alt UPS Qoltec widget](images/ups_qoltec_53770.png)
+![Alt text](images/ups_qoltec_53770.png)
 
 ups_tray_widget.py - ikona UPS Qoltec w zasobniku systemowym (XFCE: Obszar powiadomień).
 
